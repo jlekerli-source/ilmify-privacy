@@ -46,7 +46,7 @@
     <h1>Ilmify — Account &amp; Sync Data Deletion</h1>
     <p class="updated">App: <strong>Ilmify</strong> (unified iOS 1.17 &amp; Android 0.1.84+ / 0.1.87) · Developer &amp; Data Controller: <strong>Jason Omar Turkmani</strong> (Switzerland) · Last updated: December 22, 2026</p>
 
-    <p><strong>Android:</strong> the current Android app has no working sign-in yet, so no Ilmify account can be created in it. The steps below apply to accounts created on iPhone or iPad, and to Android once sign-in is switched on there.</p>
+    <p><strong>Android:</strong> an account can be created from version 0.1.123 on, with Google Sign-In. The steps below are the same on iPhone, iPad and Android.</p>
 
     <p>Creating an Ilmify account (via Sign in with Apple or Google Sign-In) is completely optional and is used only for <strong>Together</strong> spaces (Global/City, Masjid, Family, Friends) and optional <strong>End-to-End Encrypted (E2EE) Cloud Sync</strong>. You can permanently delete your Ilmify account and all associated server data at any time — either instantly inside the app or by web/email request if you have already uninstalled the app.</p>
 
@@ -88,7 +88,7 @@
               <li>Apple / Google sign-in token revocation (Apple tokens are revoked server-side; you may also remove Ilmify in your Apple ID or Google Account security settings)</li>
             </ul>
           </td>
-          <td><strong>Permanently purged / anonymized immediately</strong> on in-app deletion (or upon completion of your email request). <strong>Zero personal data is retained</strong> after deletion. (Note: exact GPS coordinates are never transmitted to or stored on Ilmify servers—<a href="index.html#nearby-masajid">Find nearby Masajid</a> uses only on-device <code>0.1°</code> / ~11 km grid rounding.)</td>
+          <td><strong>Permanently purged / anonymized immediately</strong> on in-app deletion (or upon completion of your email request). Nothing about you stays in our live database, except the short-lived security notes named below. Recovery copies of the database are overwritten after at most 7 days. (Note: exact GPS coordinates are never transmitted to or stored on Ilmify servers—<a href="index.html#nearby-masajid">Find nearby Masajid</a> uses only on-device <code>0.1°</code> / ~11 km grid rounding.)</td>
         </tr>
         <tr>
           <td><strong>Stays local on your device only</strong></td>
@@ -97,8 +97,8 @@
         </tr>
         <tr>
           <td><strong>Retained after deletion</strong></td>
-          <td>None.</td>
-          <td><strong>Zero personal data retained.</strong> (Separate, non-personal aggregate totals cannot be linked to any account. If you previously opted into anonymous usage events or recitation donations, see our <a href="index.html">Privacy Policy</a> for their separate controls.)</td>
+          <td>Short-lived security notes, without your name</td>
+          <td>A scrambled form of your sign-in with that day’s misuse counters, at most until the end of the next day, and the notes described under <a href="index.html#groups">Groups</a> in the Privacy Policy. (Separate, non-personal aggregate totals cannot be linked to any account. If you previously opted into anonymous usage events or recitation donations, see our <a href="index.html">Privacy Policy</a> for their separate controls.)</td>
         </tr>
       </tbody>
     </table>
