@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ilmify — Account &amp; Sync Data Deletion</title>
+  <title>Ilmify — Delete your account</title>
   <style>
     body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; line-height: 1.6; margin: 0; background: #f7f5ef; color: #242722; }
     main { max-width: 760px; margin: 0 auto; padding: 48px 20px 72px; }
@@ -43,161 +43,217 @@
   </ul>
 
   <section id="en" lang="en">
-    <h1>Ilmify — Account &amp; Sync Data Deletion</h1>
-    <p class="updated">App: <strong>Ilmify</strong> (unified iOS 1.17 &amp; Android 0.1.84+ / 0.1.87) · Developer &amp; Data Controller: <strong>Jason Omar Turkmani</strong> (Switzerland) · Last updated: December 22, 2026</p>
+    <h1>Ilmify — Delete your account</h1>
+    <p class="updated">App: Ilmify for iPhone, iPad and Android · Responsible: Jason Omar Turkmani (Switzerland) · Last updated: December 23, 2026</p>
+    <p>An Ilmify account is optional. You only need it for groups in Together. On iPhone and iPad you sign in with Apple, on Android with Google. Android has sign-in from version 0.1.123 on; no account can be created in earlier Android versions. You can delete your account at any time, in the app or by email.</p>
 
-    <p><strong>Android:</strong> the current Android app has no working sign-in yet, so no Ilmify account can be created in it. The steps below apply to accounts created on iPhone or iPad, and to Android once sign-in is switched on there.</p>
-
-    <p>Creating an Ilmify account (via Sign in with Apple or Google Sign-In) is completely optional and is used only for <strong>Together</strong> spaces (Global/City, Masjid, Family, Friends) and optional <strong>End-to-End Encrypted (E2EE) Cloud Sync</strong>. You can permanently delete your Ilmify account and all associated server data at any time — either instantly inside the app or by web/email request if you have already uninstalled the app.</p>
-
-    <h2>1. Instant In-App Account Deletion (Recommended)</h2>
-    <p>Deleting your account inside Ilmify immediately and atomically purges all account, Together, and sync records from Ilmify’s servers:</p>
+    <h2>1. In the app</h2>
     <ol>
-      <li>Open <strong>Ilmify</strong> on your iPhone, iPad, or Android device.</li>
-      <li>Go to <strong>Settings → Together / Sync</strong> (or <strong>Together → Account</strong>).</li>
-      <li>Tap <strong>Delete Account</strong> and confirm.</li>
+      <li>Open Ilmify.</li>
+      <li>Go to <strong>Settings → Profile → Your account</strong>, or open your account in <strong>Together</strong>.</li>
+      <li>Tap <strong>Delete account</strong> and confirm.</li>
     </ol>
-    <p>Deletion completes immediately (within seconds). Your active sign-in session is revoked, and you are signed out on this device.</p>
+    <p>Our server deletes the account at once, and you are signed out.</p>
 
-    <h2>2. Out-of-App / Web Deletion Request (If You Uninstalled Ilmify)</h2>
+    <h2>2. By email, if you no longer have the app</h2>
     <div class="callout">
-      <p style="margin:0;"><strong>Email:</strong> <a href="mailto:Jason.omar.turkmani@gmail.com?subject=Ilmify%20Account%20Deletion%20Request">Jason.omar.turkmani@gmail.com</a><br>
-      <strong>Subject:</strong> <code>Ilmify Account Deletion Request</code><br>
-      <strong>Response &amp; Completion Window:</strong> Processed within <strong>7 days</strong> (and no later than <strong>30 days</strong> under GDPR / Swiss FADP).</p>
+      <p style="margin:0;"><strong>Email:</strong> <a href="mailto:support@getilmify.com?subject=Ilmify%20Account%20Deletion%20Request">support@getilmify.com</a><br>
+      <strong>Subject:</strong> Ilmify Account Deletion Request<br>
+      <strong>Time:</strong> usually within 7 days, at most 30 days</p>
     </div>
-    <p>If you no longer have the app installed, email the address above with your <strong>Together username</strong> (or account ID, if known) and whether you signed in with <strong>Apple</strong> or <strong>Google</strong>. We may ask for brief verification to ensure the request is yours, then permanently delete your account and send written confirmation.</p>
+    <p>Write your username in Together and whether you signed in with Apple or Google. We may ask you something to make sure that the account is yours. When it is deleted, we confirm it by email.</p>
 
-    <h2>3. What Is Deleted vs. What Stays on Your Device</h2>
-    <table>
-      <thead>
-        <tr>
-          <th>Category</th>
-          <th>Data Affected</th>
-          <th>Outcome &amp; Retention</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td><strong>Deleted or anonymized immediately on Ilmify servers</strong></td>
-          <td>
-            <ul>
-              <li>Your account and sign-in records (account ID, keyed hash of your Apple/Google OAuth <code>sub</code>, username, colour, device records)</li>
-              <li>Encrypted sync data (all zero-knowledge end-to-end encrypted cloud sync backups)</li>
-              <li>Together circles &amp; memberships, daily/monthly time sync (<code>Recited</code> / <code>Read</code>) &amp; page totals, live presence, shared khatmah juz state, preferences, blocks, reports, and name holds</li>
-              <li><strong>Community Masajid:</strong> your creator link is immediately <strong>anonymized / cleared</strong> on any community Masjid you added. Surviving Masajid and owned groups automatically transfer ownership to the longest-standing member, or are deleted if you were the sole member</li>
-              <li>Apple / Google sign-in token revocation (Apple tokens are revoked server-side; you may also remove Ilmify in your Apple ID or Google Account security settings)</li>
-            </ul>
-          </td>
-          <td><strong>Permanently purged / anonymized immediately</strong> on in-app deletion (or upon completion of your email request). <strong>Zero personal data is retained</strong> after deletion. (Note: exact GPS coordinates are never transmitted to or stored on Ilmify servers—<a href="index.html#nearby-masajid">Find nearby Masajid</a> uses only on-device <code>0.1°</code> / ~11 km grid rounding.)</td>
-        </tr>
-        <tr>
-          <td><strong>Stays local on your device only</strong></td>
-          <td>Offline Qur’an reading position, bookmarks, highlights, notes, Hifz/Muraja’ah plans and records, private missed-ayah history, local recitation recordings, widgets/local daily reminders, and app preferences.</td>
-          <td>Left <strong>completely intact</strong> on your device and never stored on Ilmify’s servers (unless you enabled E2EE Sync, whose encrypted cloud copy is wiped above). Clear local data anytime via <strong>Settings → Data &amp; Privacy → Erase all learning data</strong> or by <strong>uninstalling Ilmify</strong>.</td>
-        </tr>
-        <tr>
-          <td><strong>Retained after deletion</strong></td>
-          <td>None.</td>
-          <td><strong>Zero personal data retained.</strong> (Separate, non-personal aggregate totals cannot be linked to any account. If you previously opted into anonymous usage events or recitation donations, see our <a href="index.html">Privacy Policy</a> for their separate controls.)</td>
-        </tr>
-      </tbody>
-    </table>
+    <h2>3. What is deleted and what stays</h2>
+    <p><strong>Deleted from our server:</strong></p>
+    <ul>
+      <li>your username, your colour, your account number and the scrambled number of your Apple or Google sign-in</li>
+      <li>your memberships and your settings in groups</li>
+      <li>your time with the Qur’an, your pages and all monthly totals of yours</li>
+      <li>your reports and blocks</li>
+      <li>encrypted sync data, if you once switched on sync in an earlier version</li>
+    </ul>
+    <p><strong>Stays for a time, or without you:</strong></p>
+    <ul>
+      <li>Security notes without your name: a scrambled form of your sign-in and that day’s counters against misuse. They are deleted by the end of the next day at the latest.</li>
+      <li>Recovery copies of the database. They are overwritten after at most 7 days.</li>
+      <li>A group or masjid you made stays if other people are in it. The group then belongs to the member who has been in it longest. Your link to it is deleted. If nobody else is in it, it is deleted too.</li>
+      <li>In a shared khatmah, a juz you finished stays marked as read, without your name.</li>
+    </ul>
+    <p><strong>On your device:</strong> Your place in the Qur’an, bookmarks, notes, learning progress and recordings stay on your device. You remove them by deleting the app.</p>
 
-    <h2>4. Contact &amp; Data Controller</h2>
+    <h2>4. Delete data without deleting the account</h2>
+    <ul>
+      <li><strong>Time in groups:</strong> switch off “Show my time in groups” (on Android “Share reading time”) in your account. Our server then deletes your time and your pages.</li>
+      <li><strong>Usage data:</strong> it is on by default and carries a random app number, not your account. <strong>Settings → Data &amp; Privacy → Delete my usage data</strong> deletes it.</li>
+      <li><strong>Donated recordings:</strong> “Delete my donated recordings” in the app. How this works is in the <a href="index.html">Privacy Policy</a>.</li>
+    </ul>
+
+    <h2>Contact</h2>
     <p>Jason Omar Turkmani<br>
     Etzmattrain 32, 3322 Urtenen-Schönbühl, Switzerland<br>
-    Email: <a href="mailto:Jason.omar.turkmani@gmail.com">Jason.omar.turkmani@gmail.com</a></p>
+    <a href="mailto:support@getilmify.com">support@getilmify.com</a></p>
   </section>
 
   <hr>
 
   <section id="de" lang="de">
-    <h2>Deutsch — Konto &amp; Sync-Daten löschen</h2>
-    <p><strong>Android:</strong> Die aktuelle Android-App hat noch keine funktionierende Anmeldung; ein Ilmify-Konto lässt sich darin also nicht anlegen. Die Schritte unten gelten für Konten, die auf iPhone oder iPad erstellt wurden, und für Android, sobald die Anmeldung dort eingeschaltet ist.</p>
-    <p>Ein Ilmify-Konto (über „Mit Apple anmelden“ oder „Mit Google anmelden“) ist freiwillig und wird nur für <strong>Together</strong>-Bereiche (Welt/Stadt, Masjid, Familie, Freunde) sowie die optionale <strong>Ende-zu-Ende-verschlüsselte (E2EE) Cloud-Synchronisierung</strong> genutzt. Du kannst dein Konto und alle zugehörigen Serverdaten jederzeit vollständig löschen.</p>
+    <h2>Deutsch — Konto löschen</h2>
+    <p class="updated">App: Ilmify für iPhone, iPad und Android · Verantwortlich: Jason Omar Turkmani (Schweiz) · Stand: 23. Dezember 2026</p>
+    <p>Ein Ilmify-Konto ist freiwillig. Du brauchst es nur für Gruppen in Together. Auf iPhone und iPad meldest du dich mit Apple an, auf Android mit Google. Auf Android gibt es die Anmeldung ab Version 0.1.123; in früheren Android-Versionen lässt sich kein Konto erstellen. Du kannst dein Konto jederzeit löschen, in der App oder per E-Mail.</p>
 
-    <h3>1. Sofortige Löschung in der App (empfohlen)</h3>
+    <h3>1. In der App</h3>
     <ol>
-      <li>Öffne <strong>Ilmify</strong> auf deinem iPhone, iPad oder Android-Gerät.</li>
-      <li>Gehe zu <strong>Einstellungen → Together / Sync</strong> (oder <strong>Together → Konto</strong>).</li>
+      <li>Öffne Ilmify.</li>
+      <li>Gehe zu <strong>Einstellungen → Profil → Dein Konto</strong> oder öffne dein Konto im Tab <strong>Gemeinsam</strong>.</li>
       <li>Tippe auf <strong>Konto löschen</strong> und bestätige.</li>
     </ol>
-    <p>Die App löscht bzw. anonymisiert alle zugehörigen Serverdaten sofort und unwiderruflich.</p>
+    <p>Unser Server löscht das Konto sofort, und du wirst abgemeldet.</p>
 
-    <h3>2. Löschung ohne App (per E-Mail / Web-Anfrage)</h3>
+    <h3>2. Per E-Mail, wenn du die App nicht mehr hast</h3>
     <div class="callout">
-      <p style="margin:0;"><strong>E-Mail:</strong> <a href="mailto:Jason.omar.turkmani@gmail.com?subject=Ilmify%20Konto%20l%C3%B6schen">Jason.omar.turkmani@gmail.com</a><br>
-      <strong>Betreff:</strong> <code>Ilmify Konto löschen</code><br>
-      <strong>Bearbeitungszeit:</strong> In der Regel innerhalb von <strong>7 Tagen</strong> (spätestens innerhalb von <strong>30 Tagen</strong> gemäß DSGVO / Schweizer revDSG).</p>
+      <p style="margin:0;"><strong>E-Mail:</strong> <a href="mailto:support@getilmify.com?subject=Ilmify%20Konto%20l%C3%B6schen">support@getilmify.com</a><br>
+      <strong>Betreff:</strong> Ilmify Konto löschen<br>
+      <strong>Dauer:</strong> meist innerhalb von 7 Tagen, höchstens 30 Tage</p>
     </div>
-    <p>Wenn du die App bereits deinstalliert hast, sende eine E-Mail mit deinem <strong>Together-Benutzernamen</strong> (oder deiner Konto-ID) und der Angabe, ob du dich mit <strong>Apple</strong> oder <strong>Google</strong> angemeldet hast.</p>
+    <p>Schreib deinen Benutzernamen in Together und ob du dich mit Apple oder Google angemeldet hast. Vielleicht fragen wir kurz nach, um sicherzugehen, dass es dein Konto ist. Wenn es gelöscht ist, bestätigen wir das per E-Mail.</p>
 
-    <h3>3. Was gelöscht bzw. anonymisiert wird vs. was lokal auf dem Gerät bleibt</h3>
+    <h3>3. Was gelöscht wird und was bleibt</h3>
+    <p><strong>Von unserem Server gelöscht:</strong></p>
     <ul>
-      <li><strong>Sofort vom Server gelöscht oder anonymisiert:</strong> Konto- und Anmeldedaten (Konto-ID, gehashte Apple/Google-ID, Benutzername, Geräte), alle verschlüsselten E2EE-Sync-Daten, alle Together-Kreise, Mitgliedschaften, Zeitsynchronisierung, Seitenstatistiken, Khatmah-Einträge, Meldungen/Blockierungen sowie Widerruf der Apple-/Google-Tokens. <strong>Community-Masajid:</strong> Deine Ersteller-Verknüpfung wird bei jeder von dir hinzugefügten Community-Masjid sofort <strong>anonymisiert bzw. entfernt</strong>; bestehende Masajid und eigene Gruppen werden an das dienstälteste Mitglied übertragen oder gelöscht, falls du das einzige Mitglied warst. (Genaue GPS-Koordinaten werden ohnehin niemals an Ilmify-Server übertragen oder dort gespeichert; siehe <a href="index.html#nearby-masajid">Masajid in der Nähe</a>.)</li>
-      <li><strong>Bleibt unverändert lokal auf deinem Gerät:</strong> Offline-Qur’an-Leseposition, Lesezeichen, Markierungen, Notizen, Hifz-/Muraja’ah-Pläne und -Aufzeichnungen, privater Verlauf verpasster Ayat sowie lokale Aufnahmen. Diese kannst du jederzeit unter <strong>Einstellungen → Daten &amp; Datenschutz → Alle Lerndaten löschen</strong> oder durch <strong>Deinstallieren der App</strong> entfernen.</li>
-      <li><strong>Nach der Löschung gespeichert:</strong> <strong>Keine personenbezogenen Daten.</strong></li>
+      <li>dein Benutzername, deine Farbe, deine Kontonummer und die unkenntlich gemachte Nummer deiner Apple- oder Google-Anmeldung</li>
+      <li>deine Mitgliedschaften und deine Einstellungen in Gruppen</li>
+      <li>deine Zeit mit dem Qur’an, deine Seiten und alle deine Monatssummen</li>
+      <li>deine Meldungen und Blockierungen</li>
+      <li>verschlüsselte Sync-Daten, falls du den Sync in einer früheren Version eingeschaltet hattest</li>
     </ul>
+    <p><strong>Bleibt eine Zeit lang oder ohne dich:</strong></p>
+    <ul>
+      <li>Sicherheitsvermerke ohne deinen Namen: eine unkenntlich gemachte Form deiner Anmeldung und die Zähler dieses Tages gegen Missbrauch. Sie werden spätestens bis zum Ende des nächsten Tages gelöscht.</li>
+      <li>Wiederherstellungskopien der Datenbank. Sie werden nach höchstens 7 Tagen überschrieben.</li>
+      <li>Eine Gruppe oder Masjid, die du angelegt hast, bleibt, wenn andere darin sind. Die Gruppe gehört dann dem Mitglied, das am längsten dabei ist. Deine Verbindung dazu wird gelöscht. Ist sonst niemand darin, wird auch sie gelöscht.</li>
+      <li>In einer gemeinsamen Khatmah bleibt ein Juz, den du beendet hast, als gelesen markiert, ohne deinen Namen.</li>
+    </ul>
+    <p><strong>Auf deinem Gerät:</strong> Deine Stelle im Qur’an, Lesezeichen, Notizen, Lernfortschritt und Aufnahmen bleiben auf deinem Gerät. Du entfernst sie, indem du die App löschst.</p>
+
+    <h3>4. Daten löschen, ohne das Konto zu löschen</h3>
+    <ul>
+      <li><strong>Zeit in Gruppen:</strong> Schalte in deinem Konto „Meine Zeit in Gruppen zeigen“ aus (auf Android „Lesezeit teilen“). Unser Server löscht dann deine Zeit und deine Seiten.</li>
+      <li><strong>Nutzungsdaten:</strong> Sie sind von Anfang an eingeschaltet und tragen eine zufällige App-Nummer, nicht dein Konto. <strong>Einstellungen → Daten &amp; Datenschutz → Meine Nutzungsdaten löschen</strong> löscht sie.</li>
+      <li><strong>Gespendete Aufnahmen:</strong> „Meine gespendeten Aufnahmen löschen“ in der App. Wie das geht, steht in der <a href="index.html">Datenschutzerklärung</a>.</li>
+    </ul>
+
+    <h3>Kontakt</h3>
+    <p>Jason Omar Turkmani<br>
+    Etzmattrain 32, 3322 Urtenen-Schönbühl, Schweiz<br>
+    <a href="mailto:support@getilmify.com">support@getilmify.com</a></p>
   </section>
 
   <hr>
 
   <section id="fr" lang="fr">
-    <h2>Français — Suppression du compte et des données de synchronisation</h2>
-    <p><strong>Android :</strong> l’app Android actuelle n’a pas encore de connexion fonctionnelle ; aucun compte Ilmify ne peut donc y être créé. Les étapes ci-dessous concernent les comptes créés sur iPhone ou iPad, et Android dès que la connexion y sera activée.</p>
-    <p>La création d’un compte Ilmify (via Connexion avec Apple ou Google) est facultative et sert uniquement aux espaces <strong>Together</strong> (Monde/Ville, Masjid, Famille, Amis) et à la <strong>synchronisation chiffrée de bout en bout (E2EE)</strong>. Vous pouvez supprimer définitivement votre compte et toutes les données serveur associées à tout moment.</p>
+    <h2>Français — Supprimer ton compte</h2>
+    <p class="updated">App : Ilmify pour iPhone, iPad et Android · Responsable : Jason Omar Turkmani (Suisse) · Mise à jour : 23 décembre 2026</p>
+    <p>Un compte Ilmify est facultatif. Tu n’en as besoin que pour les groupes dans Together. Sur iPhone et iPad, tu te connectes avec Apple, sur Android avec Google. Sur Android, la connexion existe à partir de la version 0.1.123 ; les versions Android plus anciennes ne permettent pas de créer un compte. Tu peux supprimer ton compte à tout moment, dans l’app ou par e-mail.</p>
 
-    <h3>1. Suppression immédiate dans l’application (recommandée)</h3>
+    <h3>1. Dans l’app</h3>
     <ol>
-      <li>Ouvrez <strong>Ilmify</strong> sur votre iPhone, iPad ou appareil Android.</li>
-      <li>Allez dans <strong>Réglages → Together / Sync</strong> (ou <strong>Together → Compte</strong>).</li>
-      <li>Appuyez sur <strong>Supprimer le compte</strong> puis confirmez.</li>
+      <li>Ouvre Ilmify.</li>
+      <li>Va dans <strong>Réglages → Profil → Ton compte</strong>, ou ouvre ton compte dans l’onglet <strong>Ensemble</strong>.</li>
+      <li>Touche <strong>Supprimer le compte</strong> et confirme.</li>
     </ol>
-    <p>L’application efface ou anonymise immédiatement et définitivement toutes les données associées sur les serveurs d’Ilmify.</p>
+    <p>Notre serveur supprime le compte immédiatement et ta session est fermée.</p>
 
-    <h3>2. Demande hors application (si vous avez désinstallé Ilmify)</h3>
+    <h3>2. Par e-mail, si tu n’as plus l’app</h3>
     <div class="callout">
-      <p style="margin:0;"><strong>E-mail :</strong> <a href="mailto:Jason.omar.turkmani@gmail.com?subject=Ilmify%20Account%20Deletion%20Request">Jason.omar.turkmani@gmail.com</a><br>
-      <strong>Objet :</strong> <code>Ilmify Account Deletion Request</code><br>
-      <strong>Délai de traitement :</strong> Sous <strong>7 jours</strong> en règle générale (et au plus tard <strong>30 jours</strong> selon le RGPD / la LPD suisse).</p>
+      <p style="margin:0;"><strong>E-mail :</strong> <a href="mailto:support@getilmify.com?subject=Suppression%20du%20compte%20Ilmify">support@getilmify.com</a><br>
+      <strong>Objet :</strong> Suppression du compte Ilmify<br>
+      <strong>Délai :</strong> en général 7 jours, 30 jours au maximum</p>
     </div>
-    <p>Si vous avez déjà désinstallé l’app, écrivez à l’adresse ci-dessus en indiquant votre <strong>nom d’utilisateur Together</strong> (ou identifiant de compte) et votre fournisseur (<strong>Apple</strong> ou <strong>Google</strong>).</p>
+    <p>Écris ton nom d’utilisateur dans Together et précise si tu t’es connecté avec Apple ou Google. Nous te poserons peut-être une question pour vérifier que le compte est bien le tien. Une fois le compte supprimé, nous te le confirmons par e-mail.</p>
 
-    <h3>3. Ce qui est supprimé ou anonymisé vs ce qui reste sur votre appareil</h3>
+    <h3>3. Ce qui est supprimé et ce qui reste</h3>
+    <p><strong>Supprimé de notre serveur :</strong></p>
     <ul>
-      <li><strong>Supprimé ou anonymisé immédiatement sur les serveurs d’Ilmify :</strong> les données de compte et de connexion (identifiant de compte, empreinte hachée Apple/Google, nom d’utilisateur, appareils), toutes les sauvegardes chiffrées E2EE, tous les cercles et adhésions Together, la synchronisation du temps et des pages, les khatmah partagées, les blocages/signalements, ainsi que la révocation des jetons Apple/Google. <strong>Mosquées communautaires :</strong> votre lien de créateur est immédiatement <strong>anonymisé/effacé</strong> sur toute mosquée communautaire que vous avez ajoutée ; les mosquées et groupes actifs sont transférés au membre le plus ancien ou supprimés si vous en étiez le seul membre. (Aucune coordonnée GPS exacte n’est jamais transmise ni stockée sur les serveurs d’Ilmify ; voir <a href="index.html#nearby-masajid">Masajid à proximité</a>.)</li>
-      <li><strong>Reste intact localement sur votre appareil :</strong> position de lecture du Coran hors ligne, signets, surlignages, notes, plans et suivis Hifz/Muraja’ah, historique privé d’ayats manqués et enregistrements locaux. Vous pouvez les effacer à tout moment dans <strong>Réglages → Données et confidentialité → Effacer toutes les données d’apprentissage</strong> ou en <strong>désinstallant Ilmify</strong>.</li>
-      <li><strong>Conservé après suppression :</strong> <strong>Aucune donnée personnelle.</strong></li>
+      <li>ton nom d’utilisateur, ta couleur, ton numéro de compte et le numéro brouillé de ta connexion Apple ou Google</li>
+      <li>tes adhésions et tes réglages dans les groupes</li>
+      <li>ton temps avec le Qur’an, tes pages et tous tes totaux mensuels</li>
+      <li>tes signalements et tes blocages</li>
+      <li>les données de synchronisation chiffrées, si tu avais activé la synchronisation dans une version précédente</li>
     </ul>
+    <p><strong>Reste pour un temps, ou sans toi :</strong></p>
+    <ul>
+      <li>Des notes de sécurité sans ton nom : une forme brouillée de ta connexion et les compteurs du jour contre les abus. Elles sont supprimées au plus tard à la fin du lendemain.</li>
+      <li>Les copies de restauration de la base de données. Elles sont écrasées après 7 jours au maximum.</li>
+      <li>Un groupe ou une mosquée que tu as créés restent si d’autres personnes en font partie. Le groupe appartient alors au membre le plus ancien. Ton lien avec eux est supprimé. S’il n’y a personne d’autre, ils sont supprimés aussi.</li>
+      <li>Dans une khatmah partagée, un juz que tu as terminé reste marqué comme lu, sans ton nom.</li>
+    </ul>
+    <p><strong>Sur ton appareil :</strong> Ta place dans le Qur’an, tes marque-pages, tes notes, ta progression et tes enregistrements restent sur ton appareil. Tu les effaces en supprimant l’app.</p>
+
+    <h3>4. Supprimer des données sans supprimer le compte</h3>
+    <ul>
+      <li><strong>Temps dans les groupes :</strong> désactive « Afficher mon temps dans les groupes » (sur Android « Partager le temps de lecture ») dans ton compte. Notre serveur supprime alors ton temps et tes pages.</li>
+      <li><strong>Données d’utilisation :</strong> elles sont activées dès le départ et portent un numéro d’app aléatoire, pas ton compte. <strong>Réglages → Données et confidentialité → Supprimer mes données d’utilisation</strong> les supprime.</li>
+      <li><strong>Enregistrements donnés :</strong> « Supprimer mes enregistrements donnés » dans l’app. La <a href="index.html">politique de confidentialité</a> explique comment cela fonctionne.</li>
+    </ul>
+
+    <h3>Contact</h3>
+    <p>Jason Omar Turkmani<br>
+    Etzmattrain 32, 3322 Urtenen-Schönbühl, Suisse<br>
+    <a href="mailto:support@getilmify.com">support@getilmify.com</a></p>
   </section>
 
   <hr>
 
   <section id="ar" lang="ar" dir="rtl">
-    <h2>العربية — حذف الحساب وبيانات المزامنة</h2>
-    <p><strong>Android:</strong> لا يتضمن تطبيق Android الحالي تسجيل دخول يعمل بعد، فلا يمكن إنشاء حساب Ilmify فيه. وتخص الخطوات أدناه الحسابات المُنشأة على iPhone أو iPad، وتسري على Android عند تفعيل تسجيل الدخول فيه.</p>
-    <p>إنشاء حساب في <strong>Ilmify</strong> (عبر تسجيل الدخول باستخدام Apple أو Google) أمر اختياري تمامًا ويُستخدم فقط لمساحات <strong>Together</strong> (العالم/المدينة، المسجد، العائلة، الأصدقاء) وخدمة <strong>المزامنة السحابية المشفّرة من طرف إلى طرف (E2EE)</strong>. يمكنك حذف حسابك وجميع بيانات الخادم المرتبطة به نهائيًا في أي وقت.</p>
+    <h2>العربية — حذف الحساب</h2>
+    <p class="updated">التطبيق: Ilmify على iPhone وiPad وAndroid · المسؤول: Jason Omar Turkmani (سويسرا) · آخر تحديث: 23 ديسمبر 2026</p>
+    <p>حساب Ilmify اختياري، ولا تحتاج إليه إلا للمجموعات في Together. على iPhone وiPad تسجّل الدخول عبر Apple، وعلى Android عبر Google. يتوفر تسجيل الدخول على Android ابتداءً من الإصدار 0.1.123، ولا يمكن إنشاء حساب في إصدارات Android الأقدم. يمكنك حذف حسابك في أي وقت، من التطبيق أو بالبريد الإلكتروني.</p>
 
-    <h3>1. الحذف الفوري داخل التطبيق (موصى به)</h3>
+    <h3>1. من التطبيق</h3>
     <ol>
-      <li>افتح تطبيق <strong>Ilmify</strong> على جهاز iPhone أو iPad أو Android.</li>
-      <li>انتقل إلى <strong>الإعدادات ← Together / المزامنة</strong> (أو <strong>Together ← الحساب</strong>).</li>
-      <li>اضغط على <strong>حذف الحساب</strong> ثم أكّد الحذف.</li>
+      <li>افتح Ilmify.</li>
+      <li>انتقل إلى <strong>الإعدادات ← الملف الشخصي ← حسابك</strong>، أو افتح حسابك من تبويب <strong>معًا</strong>.</li>
+      <li>اضغط على <strong>حذف الحساب</strong> ثم أكّد.</li>
     </ol>
-    <p>يقوم التطبيق بحذف أو تجهيل جميع بيانات الحساب والمزامنة فورًا وبشكل نهائي.</p>
+    <p>يحذف خادمنا الحساب فورًا ويُسجَّل خروجك.</p>
 
-    <h3>2. طلب الحذف عبر الويب / البريد الإلكتروني (إذا قمت بإلغاء تثبيت التطبيق)</h3>
+    <h3>2. بالبريد الإلكتروني إذا لم يعد التطبيق لديك</h3>
     <div class="callout">
-      <p style="margin:0;"><strong>البريد الإلكتروني:</strong> <a href="mailto:Jason.omar.turkmani@gmail.com?subject=Ilmify%20Account%20Deletion%20Request">Jason.omar.turkmani@gmail.com</a><br>
-      <strong>مدة التنفيذ:</strong> خلال <strong>7 أيام</strong> عادةً (وبحد أقصى <strong>30 يومًا</strong>).</p>
+      <p style="margin:0;"><strong>البريد الإلكتروني:</strong> <a href="mailto:support@getilmify.com?subject=%D8%AD%D8%B0%D9%81%20%D8%AD%D8%B3%D8%A7%D8%A8%20Ilmify">support@getilmify.com</a><br>
+      <strong>الموضوع:</strong> حذف حساب Ilmify<br>
+      <strong>المدة:</strong> خلال 7 أيام عادةً، و30 يومًا كحد أقصى</p>
     </div>
-    <p>أرسل لنا اسم المستخدم الخاص بك في Together (أو معرّف الحساب) مع توضيح ما إذا كنت قد سجّلت الدخول عبر <strong>Apple</strong> أو <strong>Google</strong>، وسنحذف حسابك نهائيًا ونرسل لك تأكيدًا.</p>
+    <p>اكتب اسم المستخدم الخاص بك في Together، واذكر هل سجّلت الدخول عبر Apple أو Google. قد نسألك سؤالًا للتأكد من أن الحساب لك. وبعد حذفه نؤكد لك ذلك بالبريد الإلكتروني.</p>
 
-    <h3>3. ما الذي يُحذف أو يُجهَّل فورًا مقابل ما يبقى على جهازك</h3>
+    <h3>3. ما الذي يُحذف وما الذي يبقى</h3>
+    <p><strong>يُحذف من خادمنا:</strong></p>
     <ul>
-      <li><strong>يُحذف أو يُجهَّل فورًا على خوادم Ilmify:</strong> سجلات الحساب وتسجيل الدخول (معرّف الحساب، التجزئة المشفّرة لمعرّف Apple/Google، اسم المستخدم، الأجهزة)، وجميع نسخ المزامنة المشفّرة، وجميع دوائر وعضويات Together، ومزامنة الوقت وإحصاءات الصفحات والختمات المشتركة، والبلاغات والحظر، وإلغاء رموز Apple/Google. <strong>المساجد المجتمعية:</strong> يتم فورًا <strong>تجهيل وإزالة رابط المنشئ الخاص بك</strong> عن أي مسجد مجتمعي أضفته؛ وتنتقل ملكية المساجد والمجموعات القائمة إلى أقدم عضو أو تُحذف إذا كنت العضو الوحيد فيها. (لا يتم إرسال أو تخزين إحداثيات GPS الدقيقة على خوادم Ilmify أبدًا؛ راجع <a href="index.html#nearby-masajid">البحث عن المساجد القريبة</a>.) <strong>لا يتم الاحتفاظ بأي بيانات شخصية</strong> بعد الحذف.</li>
-      <li><strong>يبقى محليًا على جهازك دون مساس:</strong> موضع قراءة القرآن دون اتصال، والعلامات المرجعية، والتظليل، والملاحظات، وخطط وسجلات الحفظ والمراجعة، وسجل الآيات الفائتة الخاص بك، والتسجيلات المحلية. يمكنك مسحها في أي وقت من <strong>الإعدادات ← البيانات والخصوصية ← مسح جميع بيانات التعلّم</strong> أو عن طريق <strong>إلغاء تثبيت التطبيق</strong>.</li>
+      <li>اسم المستخدم واللون ورقم الحساب والرقم المموّه لتسجيل دخولك عبر Apple أو Google</li>
+      <li>عضوياتك وإعداداتك في المجموعات</li>
+      <li>وقتك مع القرآن وصفحاتك وجميع مجاميعك الشهرية</li>
+      <li>بلاغاتك وعمليات الحظر</li>
+      <li>بيانات المزامنة المشفّرة، إن كنت قد فعّلت المزامنة في إصدار سابق</li>
     </ul>
+    <p><strong>يبقى مدة قصيرة، أو يبقى دون صلة بك:</strong></p>
+    <ul>
+      <li>ملاحظات أمان دون اسمك: صيغة مموّهة من تسجيل دخولك وعدّادات ذلك اليوم لمنع إساءة الاستخدام. تُحذف في موعد أقصاه نهاية اليوم التالي.</li>
+      <li>نسخ استعادة قاعدة البيانات. تُستبدل بالكتابة فوقها خلال 7 أيام كحد أقصى.</li>
+      <li>تبقى المجموعة أو المسجد الذي أضفته إذا كان فيه أشخاص آخرون، وتنتقل المجموعة حينها إلى أقدم عضو فيها، وتُحذف صلتك بها. وإن لم يكن فيها أحد غيرك فإنها تُحذف أيضًا.</li>
+      <li>في الختمة المشتركة يبقى الجزء الذي أتممته معلَّمًا على أنه مقروء، دون اسمك.</li>
+    </ul>
+    <p><strong>على جهازك:</strong> يبقى على جهازك موضع قراءتك في القرآن والعلامات المرجعية والملاحظات وتقدّمك في التعلّم وتسجيلاتك. تُزال هذه البيانات بحذف التطبيق.</p>
+
+    <h3>4. حذف بيانات دون حذف الحساب</h3>
+    <ul>
+      <li><strong>الوقت في المجموعات:</strong> أوقف «إظهار وقتي في المجموعات» (على Android «مشاركة وقت القراءة») في حسابك، فيحذف خادمنا وقتك وصفحاتك.</li>
+      <li><strong>بيانات الاستخدام:</strong> هي مفعّلة من البداية وتحمل رقمًا عشوائيًا للتطبيق لا حسابك. تُحذف من <strong>الإعدادات ← البيانات والخصوصية ← حذف بيانات استخدامي</strong>.</li>
+      <li><strong>التسجيلات المتبرَّع بها:</strong> «حذف تسجيلاتي المتبرَّع بها» في التطبيق. طريقة ذلك مذكورة في <a href="index.html">سياسة الخصوصية</a>.</li>
+    </ul>
+
+    <h3>التواصل</h3>
+    <p>Jason Omar Turkmani<br>
+    Etzmattrain 32, 3322 Urtenen-Schönbühl, سويسرا<br>
+    <a href="mailto:support@getilmify.com">support@getilmify.com</a></p>
   </section>
 </article></main>
 </body>
